@@ -32,12 +32,5 @@
       "email": "modules@sunnysideup.co.nz",
       "role": "lead developer"
     }
-  ],
-  "yet-to-update": {
-    "sunnysideup/selected-colour-picker": {
-      "section": "require",
-      "current": "^5.0-dev",
-      "reason": "no-compatible-stable-release"
-    }
-  }
+  ]
 }
