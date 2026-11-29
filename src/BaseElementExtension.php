@@ -29,6 +29,7 @@ class BaseElementExtension extends Extension
         // 'large',
         // 'xlarge',
     ];
+
     private static $margin_only_options = [
         // 'none',
         // 'small',
@@ -36,6 +37,7 @@ class BaseElementExtension extends Extension
         // 'large',
         // 'xlarge',
     ];
+
     private static $padding_only_options = [
         // 'none',
         // 'small',
