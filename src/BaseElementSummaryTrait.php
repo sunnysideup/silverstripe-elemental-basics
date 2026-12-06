@@ -1,5 +1,7 @@
 <?php
 
+namespace Sunnysideup\ElementalBasics;
+
 use SilverStripe\ORM\FieldType\DBHTMLText;
 
 trait BaseElementSummaryTrait
