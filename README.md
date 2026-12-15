@@ -12,6 +12,11 @@
 
 Adds padding, margin and background / foreground color to any element.
 
+### Element summaries
+
+Element classes can use `Sunnysideup\ElementalBasics\BaseElementSummaryTrait`
+to provide a summary in the CMS.
+
 ### Background colours
 
 Make sure you review the associated colour module on how to implement colours!
